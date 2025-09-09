@@ -1,0 +1,85 @@
+/* All common css start  */
+*{
+    margin: 0%;
+    padding: 0%;
+}
+h1,h2,h3,h4,h5,h6,p,span,ul,li{
+    margin: 0%;
+    padding: 0%;
+    line-height: 0.8;
+}
+/* All common css end  */
+#besicJs{
+    background-image: linear-gradient(to right, #372e05, #375126, #17755b, #0097a3, #12b4eb);
+    height: 400px;
+}
+button{
+    margin-top: 20px;
+    margin-right: 20px;
+    padding: 8px 20px;
+    background-image: linear-gradient(to right, #370531, #4c1056, #582282, #523ab4, #1256eb);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+}
+.box{
+    margin-top: 20px;
+    height: 250px;
+    width: 250px;
+    background-color: green;
+    border-radius: 10px;
+}
+.add{
+     height: 250px;
+    width: 500px;
+    background-color: red;
+    border-radius: 10px;
+}
+
+#counterDown{
+    margin-top: 20px;
+}
+.colonRelative{
+    position: relative;
+}
+.colon {
+    position: absolute;
+    top: 50px;
+    right: -5px;
+}
+.colon h4{
+     color: #000;
+    font-size: 40px;
+}
+.besicTwo{
+      padding: 20px;
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-image: linear-gradient(to right, #123705, #004631, #00538a, #0057e4, #3612eb);
+}
+.besicTwo h3{
+    color: yellow;
+}
+.besicTwo h4{
+    padding-top: 20px;
+}
+
+#counterUp{
+    margin: 20px 0;
+}
+.besicThree{
+    margin-top: 20px;
+    padding: 20px;
+    background-image: linear-gradient(to right top, #0f4697, #35cc17, #008793, #82b884, #a8eb12);
+    text-align: center;
+    border-radius: 10px;
+}
+.besicThree h3{
+    color: red;
+}
+.besicThree h4{
+    padding-top: 20px;
+    color: #fff;
+}
